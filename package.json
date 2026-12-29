@@ -1,0 +1,39 @@
+{
+  "name": "multi-llm-circuit-breaker",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript Multi-LLM Router with CLOSED/OPEN/HALF_OPEN Circuit Breakers, per-request timeouts, and automatic provider fallback.",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "files": ["dist"],
+  "keywords": [
+    "llm",
+    "ai",
+    "circuit-breaker",
+    "fallback",
+    "openai",
+    "anthropic",
+    "groq",
+    "typescript",
+    "resilience",
+    "langgraph"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}
