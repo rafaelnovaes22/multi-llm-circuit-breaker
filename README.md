@@ -23,10 +23,16 @@ stateDiagram-v2
 
 ---
 
+## Installation
+
+```bash
+npm install multi-llm-circuit-breaker
+```
+
 ## Quick Usage
 
 ```ts
-import { MultiLLMRouter } from './src/index.js';
+import { MultiLLMRouter } from 'multi-llm-circuit-breaker';
 
 const router = new MultiLLMRouter<string, string>(
   [

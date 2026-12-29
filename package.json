@@ -24,12 +24,22 @@
     "resilience",
     "langgraph"
   ],
+  "author": "Rafael de Novaes",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rafaelnovaes22/multi-llm-circuit-breaker.git"
+  },
+  "homepage": "https://github.com/rafaelnovaes22/multi-llm-circuit-breaker#readme",
+  "bugs": {
+    "url": "https://github.com/rafaelnovaes22/multi-llm-circuit-breaker/issues"
+  },
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
   "devDependencies": {
     "@types/node": "^22.13.10",
